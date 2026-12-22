@@ -1,0 +1,38 @@
+{
+  "file": "resume_03.pdf",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Charu Demo",
+    "skills": [
+      "Python",
+      "scikit-learn",
+      "pandas"
+    ],
+    "years_of_experience": 1,
+    "education": [
+      "BTech Information Technology, Sample College, 2025"
+    ],
+    "strengths": [
+      "Built a classification project; documented evaluation metrics"
+    ],
+    "gaps": [
+      "Production model monitoring"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Python",
+        "evidence": "Skills: Python, scikit-learn, pandas."
+      },
+      {
+        "skill": "scikit-learn",
+        "evidence": "Skills: Python, scikit-learn, pandas."
+      },
+      {
+        "skill": "pandas",
+        "evidence": "Skills: Python, scikit-learn, pandas."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

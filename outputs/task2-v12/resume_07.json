@@ -1,0 +1,43 @@
+{
+  "file": "resume_07.pdf",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Gita Demo",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "Excel",
+      "data modelling"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "MBA Business Analytics, Example University, 2020"
+    ],
+    "strengths": [
+      "Documented business metrics; created stakeholder dashboards"
+    ],
+    "gaps": [
+      "Tableau"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "SQL",
+        "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+      },
+      {
+        "skill": "Tableau",
+        "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+      },
+      {
+        "skill": "Excel",
+        "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+      },
+      {
+        "skill": "data modelling",
+        "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

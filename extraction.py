@@ -13,6 +13,28 @@ SYSTEM_PROMPT = PROMPT_PATH.read_text(encoding="utf-8")
 SCHEMA = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
 
 
+
+def configure_version(version: str):
+    global PROMPT_VERSION, SCHEMA_VERSION
+    global PROMPT_PATH, SCHEMA_PATH, SYSTEM_PROMPT, SCHEMA
+
+    versions = {
+        "1.0.0": ("1", "resume_schema_v1.json"),
+        "1.1.0": ("1.1", "resume_schema_v1.1.json"),
+    }
+
+    schema_version, schema_file = versions[version]
+
+    PROMPT_VERSION = version
+    SCHEMA_VERSION = schema_version
+    PROMPT_PATH = ROOT / "prompts" / f"resume_extraction_v{version}.txt"
+    SCHEMA_PATH = ROOT / "schema" / schema_file
+
+    SYSTEM_PROMPT = PROMPT_PATH.read_text(encoding="utf-8")
+    SCHEMA = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    Draft202012Validator.check_schema(SCHEMA)
+
+
 def validate_result(result: dict, resume: str) -> None:
     """Check schema, one exact evidence quote per skill, and no duplicates."""
     Draft202012Validator(SCHEMA).validate(result)

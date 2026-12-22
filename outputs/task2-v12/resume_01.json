@@ -1,0 +1,43 @@
+{
+  "file": "resume_01.pdf",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Ananya Demo",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "BSc Statistics, Example University, 2022"
+    ],
+    "strengths": [
+      "Built sales dashboards; automated monthly reports"
+    ],
+    "gaps": [
+      "Cloud deployment"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Python",
+        "evidence": "Skills: Python, SQL, Excel, Power BI."
+      },
+      {
+        "skill": "SQL",
+        "evidence": "Skills: Python, SQL, Excel, Power BI."
+      },
+      {
+        "skill": "Excel",
+        "evidence": "Skills: Python, SQL, Excel, Power BI."
+      },
+      {
+        "skill": "Power BI",
+        "evidence": "Skills: Python, SQL, Excel, Power BI."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

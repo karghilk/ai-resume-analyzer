@@ -1,0 +1,48 @@
+{
+  "file": "resume_05.pdf",
+  "status": "ERROR",
+  "result": {
+    "candidate_name": "Esha Demo",
+    "skills": [
+      "JavaScript",
+      "React",
+      "CSS",
+      "HTML"
+    ],
+    "years_of_experience": 1.5,
+    "education": [
+      "BSc Computer Science, Sample College, 2023"
+    ],
+    "strengths": [
+      "Built responsive forms",
+      "Improved keyboard navigation"
+    ],
+    "gaps": [
+      "Automated accessibility testing"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "JavaScript",
+        "evidence": "Skills: JavaScript."
+      },
+      {
+        "skill": "React",
+        "evidence": "Skills: React."
+      },
+      {
+        "skill": "CSS",
+        "evidence": "Skills: CSS."
+      },
+      {
+        "skill": "HTML",
+        "evidence": "Skills: HTML."
+      },
+      {
+        "skill": "Automated accessibility testing",
+        "evidence": "Development area: Automated accessibility testing."
+      }
+    ]
+  },
+  "error": "exactly one evidence item is required for each listed skill",
+  "finish_reason": "stop"
+}

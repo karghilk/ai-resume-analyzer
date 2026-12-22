@@ -1,0 +1,418 @@
+{
+  "mode": "real_llm",
+  "model": {
+    "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_cpp_python": "0.3.2"
+  },
+  "prompt_version": "1.1.0",
+  "schema_version": "1.1",
+  "temperature": 0.0,
+  "seed": 42,
+  "response_format": "json_schema",
+  "attempted": 8,
+  "valid": 0,
+  "invalid": 8,
+  "results": [
+    {
+      "file": "resume_01.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Ananya Demo",
+        "skills": [
+          "Python",
+          "SQL",
+          "Excel",
+          "Power BI"
+        ],
+        "years_of_experience": 2,
+        "education": [
+          "BSc Statistics, Example University, 2022"
+        ],
+        "strengths": [
+          "Built sales dashboards; automated monthly reports"
+        ],
+        "gaps": [
+          "Cloud deployment"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Python",
+            "evidence": "Skills: Python."
+          },
+          {
+            "skill": "SQL",
+            "evidence": "Skills: SQL."
+          },
+          {
+            "skill": "Excel",
+            "evidence": "Skills: Excel."
+          },
+          {
+            "skill": "Power BI",
+            "evidence": "Skills: Power BI."
+          },
+          {
+            "skill": "Cloud deployment",
+            "evidence": "Development area: Cloud deployment."
+          },
+          {
+            "skill": "Automated monthly reports",
+            "evidence": "Development area: Cloud deployment."
+          },
+          {
+            "skill": "Documented dashboard refresh steps for teammates",
+            "evidence": "Development area: Cloud deployment."
+          },
+          {
+            "skill": "Prepared weekly Excel summaries",
+            "evidence": "Development area: Cloud deployment."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_02.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Bala Demo",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "years_of_experience": 4,
+        "education": [
+          "BE Computer Science, Example Institute, 2019"
+        ],
+        "strengths": [
+          "Designed REST APIs; wrote automated tests"
+        ],
+        "gaps": [
+          "Kubernetes"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Python",
+            "evidence": "Skills: Python."
+          },
+          {
+            "skill": "FastAPI",
+            "evidence": "Skills: FastAPI."
+          },
+          {
+            "skill": "PostgreSQL",
+            "evidence": "Skills: PostgreSQL."
+          },
+          {
+            "skill": "Docker",
+            "evidence": "Skills: Docker."
+          },
+          {
+            "skill": "Kubernetes",
+            "evidence": "Skills: Kubernetes."
+          },
+          {
+            "skill": "Onboarding guide",
+            "evidence": "Skills: Onboarding guide."
+          },
+          {
+            "skill": "Health checks",
+            "evidence": "Skills: Health checks."
+          },
+          {
+            "skill": "New developers",
+            "evidence": "Skills: New developers."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_03.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Charu Demo",
+        "skills": [
+          "Python",
+          "scikit-learn",
+          "pandas"
+        ],
+        "years_of_experience": 1,
+        "education": [
+          "BTech Information Technology, Sample College, 2025"
+        ],
+        "strengths": [
+          "Built a classification project; documented evaluation metrics"
+        ],
+        "gaps": [
+          "Production model monitoring"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Python",
+            "evidence": "Skills: Python."
+          },
+          {
+            "skill": "scikit-learn",
+            "evidence": "Skills: scikit-learn."
+          },
+          {
+            "skill": "pandas",
+            "evidence": "Skills: pandas."
+          },
+          {
+            "skill": "Production model monitoring",
+            "evidence": "Activities: Presented a project poster at a fictional student showcase."
+          },
+          {
+            "skill": "Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation",
+            "evidence": "Activities: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation."
+          },
+          {
+            "skill": "Compared precision and recall and included a reproducible notebook",
+            "evidence": "Activities: Compared precision and recall and included a reproducible notebook."
+          },
+          {
+            "skill": "Project: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation",
+            "evidence": "Project: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation."
+          },
+          {
+            "skill": "Project: Compared precision and recall and included a reproducible notebook",
+            "evidence": "Project: Compared precision and recall and included a reproducible notebook."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_04.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Dinesh Demo",
+        "skills": [
+          "SQL",
+          "Python",
+          "pytest",
+          "Oracle"
+        ],
+        "years_of_experience": 3,
+        "education": [
+          "BCA",
+          "Example University",
+          "], "
+        ],
+        "strengths": [
+          "Verified source-to-target data",
+          "Investigated reconciliation failures"
+        ],
+        "gaps": [
+          "Development area: Streaming pipelines"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Python",
+            "evidence": "Skills: Python."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_05.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Esha Demo",
+        "skills": [
+          "JavaScript",
+          "React",
+          "CSS",
+          "HTML"
+        ],
+        "years_of_experience": 1.5,
+        "education": [
+          "BSc Computer Science, Sample College, 2023"
+        ],
+        "strengths": [
+          "Built responsive forms",
+          "Improved keyboard navigation"
+        ],
+        "gaps": [
+          "Automated accessibility testing"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "JavaScript",
+            "evidence": "Skills: JavaScript."
+          },
+          {
+            "skill": "React",
+            "evidence": "Skills: React."
+          },
+          {
+            "skill": "CSS",
+            "evidence": "Skills: CSS."
+          },
+          {
+            "skill": "HTML",
+            "evidence": "Skills: HTML."
+          },
+          {
+            "skill": "Automated accessibility testing",
+            "evidence": "Development area: Automated accessibility testing."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_06.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Farhan Demo",
+        "skills": [
+          "Linux",
+          "Bash",
+          "AWS",
+          "Git"
+        ],
+        "years_of_experience": 2,
+        "education": [
+          "Diploma Information Technology, Example Polytechnic, 2021"
+        ],
+        "strengths": [
+          "Investigated service alerts",
+          "Maintained runbooks"
+        ],
+        "gaps": [
+          "Infrastructure as code"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Linux",
+            "evidence": "Linux."
+          },
+          {
+            "skill": "Bash",
+            "evidence": "Bash."
+          },
+          {
+            "skill": "AWS",
+            "evidence": "AWS."
+          },
+          {
+            "skill": "Git",
+            "evidence": "Git."
+          },
+          {
+            "skill": "Infrastructure as code",
+            "evidence": "Infrastructure as code."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_07.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Gita Demo",
+        "skills": [
+          "SQL",
+          "Tableau",
+          "Excel",
+          "data modelling"
+        ],
+        "years_of_experience": 5,
+        "education": [
+          "MBA Business Analytics, Example University, 2020"
+        ],
+        "strengths": [
+          "Documented business metrics; created stakeholder dashboards"
+        ],
+        "gaps": [
+          "Tableau"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Tableau",
+            "evidence": "Skill: Tableau."
+          },
+          {
+            "skill": "Excel",
+            "evidence": "Skill: Excel."
+          },
+          {
+            "skill": "data modelling",
+            "evidence": "Skill: data modelling."
+          },
+          {
+            "skill": "SQL",
+            "evidence": "Skill: SQL."
+          },
+          {
+            "skill": "shared glossary",
+            "evidence": "Skill: shared glossary."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_08.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Hari Demo",
+        "skills": [
+          "Windows",
+          "Networking",
+          "PowerShell"
+        ],
+        "years_of_experience": 0,
+        "education": [
+          "BSc Computing, Example College, 2022"
+        ],
+        "strengths": [
+          "Documented troubleshooting steps",
+          "practiced ticket triage"
+        ],
+        "gaps": [
+          "Enterprise system administration"
+        ],
+        "skill_evidence": [
+          {
+            "skill": "Windows",
+            "evidence": "Windows."
+          },
+          {
+            "skill": "Networking",
+            "evidence": "Networking."
+          },
+          {
+            "skill": "PowerShell",
+            "evidence": "PowerShell."
+          },
+          {
+            "skill": "Basic Networking checks",
+            "evidence": "Basic Networking checks."
+          },
+          {
+            "skill": "Enterprise system administration",
+            "evidence": "Enterprise system administration."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    }
+  ]
+}

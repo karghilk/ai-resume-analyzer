@@ -1,0 +1,44 @@
+{
+  "file": "resume_06.txt",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Farhan Demo",
+    "skills": [
+      "Linux",
+      "Bash",
+      "AWS",
+      "Git"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "Diploma Information Technology, Example Polytechnic, 2021"
+    ],
+    "strengths": [
+      "Investigated service alerts",
+      "Maintained runbooks"
+    ],
+    "gaps": [
+      "Infrastructure as code"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Linux",
+        "evidence": "Skills: Linux, Bash, AWS, Git."
+      },
+      {
+        "skill": "Bash",
+        "evidence": "Skills: Linux, Bash, AWS, Git."
+      },
+      {
+        "skill": "AWS",
+        "evidence": "Skills: Linux, Bash, AWS, Git."
+      },
+      {
+        "skill": "Git",
+        "evidence": "Skills: Linux, Bash, AWS, Git."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

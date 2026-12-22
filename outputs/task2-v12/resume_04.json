@@ -1,0 +1,46 @@
+{
+  "file": "resume_04.txt",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Dinesh Demo",
+    "skills": [
+      "SQL",
+      "Python",
+      "pytest",
+      "Oracle"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "BCA",
+      "Example University",
+      "], "
+    ],
+    "strengths": [
+      "Verified source-to-target data",
+      "Investigated reconciliation failures"
+    ],
+    "gaps": [
+      "Development area: Streaming pipelines"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "SQL",
+        "evidence": "Skills: SQL, Python, pytest, Oracle."
+      },
+      {
+        "skill": "Python",
+        "evidence": "Skills: SQL, Python, pytest, Oracle."
+      },
+      {
+        "skill": "pytest",
+        "evidence": "Skills: SQL, Python, pytest, Oracle."
+      },
+      {
+        "skill": "Oracle",
+        "evidence": "Skills: SQL, Python, pytest, Oracle."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

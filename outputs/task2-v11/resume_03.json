@@ -1,0 +1,58 @@
+{
+  "file": "resume_03.pdf",
+  "status": "ERROR",
+  "result": {
+    "candidate_name": "Charu Demo",
+    "skills": [
+      "Python",
+      "scikit-learn",
+      "pandas"
+    ],
+    "years_of_experience": 1,
+    "education": [
+      "BTech Information Technology, Sample College, 2025"
+    ],
+    "strengths": [
+      "Built a classification project; documented evaluation metrics"
+    ],
+    "gaps": [
+      "Production model monitoring"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Python",
+        "evidence": "Skills: Python."
+      },
+      {
+        "skill": "scikit-learn",
+        "evidence": "Skills: scikit-learn."
+      },
+      {
+        "skill": "pandas",
+        "evidence": "Skills: pandas."
+      },
+      {
+        "skill": "Production model monitoring",
+        "evidence": "Activities: Presented a project poster at a fictional student showcase."
+      },
+      {
+        "skill": "Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation",
+        "evidence": "Activities: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation."
+      },
+      {
+        "skill": "Compared precision and recall and included a reproducible notebook",
+        "evidence": "Activities: Compared precision and recall and included a reproducible notebook."
+      },
+      {
+        "skill": "Project: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation",
+        "evidence": "Project: Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation."
+      },
+      {
+        "skill": "Project: Compared precision and recall and included a reproducible notebook",
+        "evidence": "Project: Compared precision and recall and included a reproducible notebook."
+      }
+    ]
+  },
+  "error": "exactly one evidence item is required for each listed skill",
+  "finish_reason": "stop"
+}

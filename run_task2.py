@@ -6,7 +6,8 @@ import os
 import sys
 from pathlib import Path
 
-from extraction import PROMPT_VERSION, SCHEMA_VERSION, extract_resume, validate_result
+import extraction
+from extraction import extract_resume, validate_result
 from resume_input import read_resume
 
 ROOT = Path(__file__).resolve().parent
@@ -54,7 +55,7 @@ def run_batch(llm, input_dir, output_dir, model_metadata, *, mode="real_llm"):
         print(f"{path.name}: {row['status']}" + (f" - {row['error']}" if row["error"] else ""), flush=True)
     manifest = {
         "mode": mode, "model": model_metadata,
-        "prompt_version": PROMPT_VERSION, "schema_version": SCHEMA_VERSION,
+        "prompt_version": extraction.PROMPT_VERSION, "schema_version": extraction.SCHEMA_VERSION,
         "temperature": 0.0, "seed": 42, "response_format": "json_schema",
         "attempted": len(results),
         "valid": sum(r["status"] == "OK" for r in results),
@@ -73,7 +74,9 @@ def main():
     parser.add_argument("--input", type=Path, default=ROOT / "samples")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "task2-real")
     parser.add_argument("--threads", type=int, default=min(4, os.cpu_count() or 1))
+    parser.add_argument("--version", choices=["1.0.0", "1.1.0"], default="1.0.0")
     args = parser.parse_args()
+    extraction.configure_version(args.version)
     if not args.model.is_file():
         parser.error("GGUF model file not found; supply the full path to your local model")
     if args.output.exists():
