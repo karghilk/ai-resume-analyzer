@@ -1,0 +1,13 @@
+resume_01.pdf: 539 characters, 112 tokens
+resume_02.txt: 516 characters, 106 tokens
+resume_03.pdf: 581 characters, 110 tokens
+resume_04.txt: 470 characters, 94 tokens
+resume_05.pdf: 506 characters, 102 tokens
+resume_06.txt: 484 characters, 103 tokens
+resume_07.pdf: 566 characters, 113 tokens
+resume_08.txt: 450 characters, 84 tokens
+empty.pdf: Error - no text found (empty or non-text PDF)
+empty.txt: Error - no text found (empty file)
+scanned.pdf: Error - no text found (scanned file; OCR required)
+Report: /workspace/scratch/360e5b06279e/resume-project/reports/resume_input_report.csv
+Processed: 11 | OK: 8 | Errors: 3

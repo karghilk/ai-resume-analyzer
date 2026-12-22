@@ -1,0 +1,12 @@
+file,status,characters,tokens,tokenizer,message
+resume_01.pdf,OK,539,112,cl100k_base,
+resume_02.txt,OK,516,106,cl100k_base,
+resume_03.pdf,OK,581,110,cl100k_base,
+resume_04.txt,OK,470,94,cl100k_base,
+resume_05.pdf,OK,506,102,cl100k_base,
+resume_06.txt,OK,484,103,cl100k_base,
+resume_07.pdf,OK,566,113,cl100k_base,
+resume_08.txt,OK,450,84,cl100k_base,
+empty.pdf,ERROR,,,,no text found (empty or non-text PDF)
+empty.txt,ERROR,,,,no text found (empty file)
+scanned.pdf,ERROR,,,,no text found (scanned file; OCR required)

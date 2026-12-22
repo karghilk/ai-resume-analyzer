@@ -1,0 +1,20 @@
+RESUME
+
+Candidate: Hari Demo
+
+Role: IT Support Trainee
+
+Experience: 0 years of professional experience.
+
+Skills: Windows, Networking, PowerShell.
+
+Strengths: Documented troubleshooting steps; practiced ticket triage.
+
+Development area: Enterprise system administration.
+
+Project: Created a Windows home lab and used PowerShell to list processes.
+
+Project: Practiced basic Networking checks using a fictional support ticket.
+
+Note: Education details are not provided.
+Page 1 of 1

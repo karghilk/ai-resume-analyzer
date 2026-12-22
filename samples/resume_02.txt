@@ -1,0 +1,22 @@
+RESUME
+
+Candidate: Bala Demo
+
+Role: Backend Developer
+
+Experience: 4 years of experience.
+
+Skills: Python, FastAPI, PostgreSQL, Docker.
+
+Education: BE Computer Science, Example Institute, 2019.
+
+Strengths: Designed REST APIs; wrote automated tests.
+
+Development area: Kubernetes.
+
+Work: At Imaginary API Works, implemented FastAPI endpoints, reviewed pull requests and maintained PostgreSQL migrations.
+
+Project: Containerized a service with Docker and added health checks.
+
+Achievement: Wrote an onboarding guide for new developers.
+Page 1 of 1
