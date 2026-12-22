@@ -1,0 +1,7 @@
+messy_resume.txt | Attempt 1: error (years_of_experience: Input should be less than or equal to 50) | tokens: 280
+messy_resume.txt | Attempt 2: success | tokens: 280
+empty_resume.txt | Attempt 0: input_error (empty resume; no inference attempted) | tokens: 0
+forced_three_failures_TEST_ONLY | Attempt 1: error (years_of_experience: Input should be less than or equal to 50) | tokens: 280
+forced_three_failures_TEST_ONLY | Attempt 2: error (years_of_experience: Input should be less than or equal to 50) | tokens: 280
+forced_three_failures_TEST_ONLY | Attempt 3: error (years_of_experience: Input should be less than or equal to 50) | tokens: 280
+Mode: test_double | Report: /tmp/task3-demo-check/summary.json

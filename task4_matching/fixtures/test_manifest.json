@@ -1,0 +1,100 @@
+{
+  "mode": "reference_fixture",
+  "note": "Unit tests only: authored skill lists, not live model results",
+  "results": [
+    {
+      "file": "resume_01.pdf",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "Python",
+          "SQL",
+          "Excel",
+          "Power BI"
+        ]
+      }
+    },
+    {
+      "file": "resume_02.txt",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ]
+      }
+    },
+    {
+      "file": "resume_03.pdf",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "Python",
+          "scikit-learn",
+          "pandas"
+        ]
+      }
+    },
+    {
+      "file": "resume_04.txt",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "SQL",
+          "Python",
+          "pytest",
+          "Oracle"
+        ]
+      }
+    },
+    {
+      "file": "resume_05.pdf",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "JavaScript",
+          "React",
+          "CSS",
+          "HTML"
+        ]
+      }
+    },
+    {
+      "file": "resume_06.txt",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "Linux",
+          "Bash",
+          "AWS",
+          "Git"
+        ]
+      }
+    },
+    {
+      "file": "resume_07.pdf",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "SQL",
+          "Tableau",
+          "Excel",
+          "data modelling"
+        ]
+      }
+    },
+    {
+      "file": "resume_08.txt",
+      "status": "OK",
+      "result": {
+        "skills": [
+          "Windows",
+          "Networking",
+          "PowerShell"
+        ]
+      }
+    }
+  ]
+}

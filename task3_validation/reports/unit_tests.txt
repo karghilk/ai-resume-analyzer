@@ -1,0 +1,16 @@
+test_boundaries_and_null (test_validation.ValidationTests.test_boundaries_and_null) ... ok
+test_empty_no_model_call (test_validation.ValidationTests.test_empty_no_model_call) ... ok
+test_extra_fields (test_validation.ValidationTests.test_extra_fields) ... ok
+test_missing_usage_is_null (test_validation.ValidationTests.test_missing_usage_is_null) ... ok
+test_nonempty_skills (test_validation.ValidationTests.test_nonempty_skills) ... ok
+test_range (test_validation.ValidationTests.test_range) ... ok
+test_reject_invalid_json (test_validation.ValidationTests.test_reject_invalid_json) ... ok
+test_reject_string_year (test_validation.ValidationTests.test_reject_string_year) ... ok
+test_retry_exhaustion (test_validation.ValidationTests.test_retry_exhaustion) ... ok
+test_retry_with_feedback_and_usage (test_validation.ValidationTests.test_retry_with_feedback_and_usage) ... ok
+test_valid (test_validation.ValidationTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

@@ -1,0 +1,38 @@
+{
+  "mode": "real_llm",
+  "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "llama_cpp_python": "0.3.2",
+  "temperature": 0.0,
+  "max_attempts": 3,
+  "result_cases": [
+    {
+      "ok": true,
+      "case_id": "messy_resume.txt",
+      "attempts": 2,
+      "result": {
+        "candidate_name": null,
+        "skills": [
+          "Python"
+        ],
+        "years_of_experience": 5.0,
+        "education": [],
+        "strengths": [],
+        "gaps": []
+      },
+      "failure": null
+    },
+    {
+      "ok": false,
+      "case_id": "empty_resume.txt",
+      "attempts": 0,
+      "result": null,
+      "failure": {
+        "code": "EMPTY_RESUME",
+        "message": "empty resume; no inference attempted"
+      }
+    }
+  ],
+  "model_calls": 2,
+  "reported_total_tokens": 597,
+  "calls_with_missing_total_tokens": 0
+}

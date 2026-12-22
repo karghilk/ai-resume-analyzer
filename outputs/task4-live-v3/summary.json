@@ -1,0 +1,49 @@
+{
+  "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "llama_cpp_python": "0.3.2",
+  "source_manifest": "outputs\\task2-v12\\manifest.json",
+  "resumed_from": "outputs\\task4-live-v2",
+  "mode": "real_llm",
+  "synthetic_only": true,
+  "temperature": 0.0,
+  "candidate_count": 8,
+  "jobs": [
+    {
+      "job_id": "python_developer",
+      "title": "Python Developer",
+      "description": "Build and maintain backend services with Python and FastAPI, query databases using SQL, package services with Docker, and collaborate through Git.",
+      "required_skills": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Docker",
+        "Git"
+      ]
+    },
+    {
+      "job_id": "data_analyst",
+      "title": "Data Analyst",
+      "description": "Analyze data with SQL and Python, prepare data using pandas, maintain Excel reports, and create dashboards in Power BI.",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "pandas",
+        "Excel",
+        "Power BI"
+      ]
+    }
+  ],
+  "pair_count": 16,
+  "attempted_calls": 32,
+  "reused_calls": 23,
+  "new_calls": 9,
+  "valid_structured_calls": 32,
+  "evidence_valid_calls": 0,
+  "rubric_valid_calls": 0,
+  "pairs_with_two_valid_scores": 16,
+  "consistent_score_pairs": 14,
+  "score_consistency_rate_among_valid_pairs": 0.875,
+  "unranked_pairs": 0,
+  "scores_with_both_evidence_and_rubric_checks": 0,
+  "note": "Provisional LLM ranking is a lab comparison, not a hiring recommendation; invalid outputs are unranked."
+}

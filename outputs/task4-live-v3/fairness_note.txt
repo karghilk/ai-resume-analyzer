@@ -1,0 +1,4 @@
+Historical and training-data biases can cause an LLM to undervalue candidates with different backgrounds or career paths.
+Exact keywords and incomplete resumes can miss transferable skills; a missing keyword is not proof of missing ability.
+Use only job-relevant evidence, exclude protected traits and irrelevant proxies, and audit error patterns and consistency.
+A human must review the original evidence, correct mistakes, consider equivalent skills, and never use these synthetic scores alone to decide hiring.
