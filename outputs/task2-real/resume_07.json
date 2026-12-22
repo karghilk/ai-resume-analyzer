@@ -1,0 +1,34 @@
+{
+  "file": "resume_07.pdf",
+  "status": "ERROR",
+  "result": {
+    "candidate_name": "Gita Demo",
+    "skills": [
+      "SQL",
+      "Tableau",
+      "Excel",
+      "data modelling"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "MBA Business Analytics",
+      "Example University",
+      "], ",
+      " ",
+      "development_area"
+    ],
+    "strengths": [
+      "Documented business metrics",
+      "created stakeholder dashboards"
+    ],
+    "gaps": [],
+    "skill_evidence": [
+      {
+        "skill": "Tableau",
+        "evidence": "Wrote a shared glossary for reporting definitions."
+      }
+    ]
+  },
+  "error": "exactly one evidence item is required for each listed skill",
+  "finish_reason": "stop"
+}

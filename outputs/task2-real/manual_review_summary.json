@@ -1,0 +1,28 @@
+{
+  "method": "manual field-level review of three actual model outputs",
+  "files_reviewed": [
+    "resume_01.pdf",
+    "resume_02.txt",
+    "resume_03.pdf"
+  ],
+  "per_resume": {
+    "resume_01.pdf": {
+      "core_errors": 6,
+      "bonus_errors": 1
+    },
+    "resume_02.txt": {
+      "core_errors": 2,
+      "bonus_errors": 1
+    },
+    "resume_03.pdf": {
+      "core_errors": 2,
+      "bonus_errors": 1
+    }
+  },
+  "core_errors": 10,
+  "core_fields_checked": 18,
+  "bonus_errors": 3,
+  "bonus_fields_checked": 3,
+  "total_errors": 13,
+  "total_fields_checked": 21
+}

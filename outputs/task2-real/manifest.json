@@ -1,0 +1,283 @@
+{
+  "mode": "real_llm",
+  "model": {
+    "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_cpp_python": "0.3.2"
+  },
+  "prompt_version": "1.0.0",
+  "schema_version": "1",
+  "temperature": 0.0,
+  "seed": 42,
+  "response_format": "json_schema",
+  "attempted": 8,
+  "valid": 0,
+  "invalid": 8,
+  "results": [
+    {
+      "file": "resume_01.pdf",
+      "status": "ERROR",
+      "result": null,
+      "error": "Expecting ',' delimiter: line 1 column 2090 (char 2089)",
+      "finish_reason": "length"
+    },
+    {
+      "file": "resume_02.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Bala Demo",
+        "skills": [
+          "Python",
+          "FastAPI",
+          "PostgreSQL",
+          "Docker"
+        ],
+        "years_of_experience": 4,
+        "education": [
+          "BE Computer Science",
+          "Example Institute",
+          "], ",
+          " ",
+          " "
+        ],
+        "strengths": [
+          "Designed REST APIs",
+          "Wrote automated tests"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "Designed REST APIs",
+            "evidence": "At Imaginary API Works, implemented FastAPI endpoints"
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_03.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Charu Demo",
+        "skills": [
+          "Python",
+          "scikit-learn",
+          "pandas"
+        ],
+        "years_of_experience": null,
+        "education": [
+          "BTech Information Technology",
+          "Sample College",
+          "], "
+        ],
+        "strengths": [
+          "Built a classification project",
+          "documented evaluation metrics"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "Python",
+            "evidence": "Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation."
+          },
+          {
+            "skill": "scikit-learn",
+            "evidence": "Compared precision and recall and included a reproducible notebook."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_04.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Dinesh Demo",
+        "skills": [
+          "SQL",
+          "Python",
+          "pytest",
+          "Oracle"
+        ],
+        "years_of_experience": 3,
+        "education": [
+          "BCA",
+          "Example University",
+          "], ",
+          " development_area"
+        ],
+        "strengths": [
+          "Verified source-to-target data",
+          "investigated reconciliation failures"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "SQL",
+            "evidence": "Verified source-to-target data"
+          },
+          {
+            "skill": "Python",
+            "evidence": "Verified source-to-target data"
+          },
+          {
+            "skill": "pytest",
+            "evidence": "Verified source-to-target data"
+          },
+          {
+            "skill": "Oracle",
+            "evidence": "Verified source-to-target data"
+          }
+        ]
+      },
+      "error": "quote for SQL does not contain the stated skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_05.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Esha Demo",
+        "skills": [
+          "JavaScript",
+          "React",
+          "CSS",
+          "HTML"
+        ],
+        "years_of_experience": 1.5,
+        "education": [
+          "BSc Computer Science",
+          "Sample College",
+          "], ",
+          " "
+        ],
+        "strengths": [
+          "Built responsive forms",
+          "Improved keyboard navigation"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "JavaScript",
+            "evidence": "Built responsive forms"
+          },
+          {
+            "skill": "React",
+            "evidence": "Improved keyboard navigation"
+          },
+          {
+            "skill": "CSS",
+            "evidence": "Built responsive forms"
+          },
+          {
+            "skill": "HTML",
+            "evidence": "Built responsive forms"
+          }
+        ]
+      },
+      "error": "quote for JavaScript does not contain the stated skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_06.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Farhan Demo",
+        "skills": [
+          "Linux",
+          "Bash",
+          "AWS",
+          "Git"
+        ],
+        "years_of_experience": 2.5,
+        "education": [
+          "Diploma Information Technology, Example Polytechnic, 2021"
+        ],
+        "strengths": [
+          "Investigated service alerts",
+          "Maintained runbooks"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "Linux",
+            "evidence": "At Imaginary Cloud Desk, checked Linux logs"
+          },
+          {
+            "skill": "Bash",
+            "evidence": "Used Bash scripts to collect diagnostics and tracked changes in Git"
+          },
+          {
+            "skill": "AWS",
+            "evidence": "Configured an AWS learning environment using dummy workloads"
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_07.pdf",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Gita Demo",
+        "skills": [
+          "SQL",
+          "Tableau",
+          "Excel",
+          "data modelling"
+        ],
+        "years_of_experience": 5,
+        "education": [
+          "MBA Business Analytics",
+          "Example University",
+          "], ",
+          " ",
+          "development_area"
+        ],
+        "strengths": [
+          "Documented business metrics",
+          "created stakeholder dashboards"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "Tableau",
+            "evidence": "Wrote a shared glossary for reporting definitions."
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    },
+    {
+      "file": "resume_08.txt",
+      "status": "ERROR",
+      "result": {
+        "candidate_name": "Hari Demo",
+        "skills": [
+          "Windows",
+          "Networking",
+          "PowerShell"
+        ],
+        "years_of_experience": null,
+        "education": [],
+        "strengths": [
+          "Documented troubleshooting steps",
+          "practiced ticket triage"
+        ],
+        "gaps": [],
+        "skill_evidence": [
+          {
+            "skill": "Windows",
+            "evidence": "Windows"
+          }
+        ]
+      },
+      "error": "exactly one evidence item is required for each listed skill",
+      "finish_reason": "stop"
+    }
+  ]
+}

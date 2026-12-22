@@ -1,0 +1,45 @@
+{
+  "file": "resume_04.txt",
+  "status": "ERROR",
+  "result": {
+    "candidate_name": "Dinesh Demo",
+    "skills": [
+      "SQL",
+      "Python",
+      "pytest",
+      "Oracle"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "BCA",
+      "Example University",
+      "], ",
+      " development_area"
+    ],
+    "strengths": [
+      "Verified source-to-target data",
+      "investigated reconciliation failures"
+    ],
+    "gaps": [],
+    "skill_evidence": [
+      {
+        "skill": "SQL",
+        "evidence": "Verified source-to-target data"
+      },
+      {
+        "skill": "Python",
+        "evidence": "Verified source-to-target data"
+      },
+      {
+        "skill": "pytest",
+        "evidence": "Verified source-to-target data"
+      },
+      {
+        "skill": "Oracle",
+        "evidence": "Verified source-to-target data"
+      }
+    ]
+  },
+  "error": "quote for SQL does not contain the stated skill",
+  "finish_reason": "stop"
+}
