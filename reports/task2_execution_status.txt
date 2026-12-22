@@ -1,0 +1,10 @@
+TASK 2 EXECUTION STATUS
+Schema and system prompt: completed and versioned.
+Synthetic sources: 8 (4 PDF, 4 TXT).
+Human-authored reference answers: 8.
+Unit tests: see task2_test_results.txt.
+Live local LLM run: NOT RUN (the local Qwen GGUF and llama-cpp-python runtime were not available here; model download did not complete).
+Actual JSON-mode model predictions: pending local run.
+Manual verification of real predictions: pending.
+Manual error count: N/A (not zero).
+The tests use a test double to verify the batch pipeline and schema/evidence error paths; do not report the test double's outcomes as LLM accuracy.

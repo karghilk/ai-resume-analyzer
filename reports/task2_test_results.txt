@@ -1,0 +1,58 @@
+test_all_reference_records (test_extraction.TestExtraction.test_all_reference_records) ... ok
+test_batch_eight_inputs_with_test_double (test_extraction.TestExtraction.test_batch_eight_inputs_with_test_double) ... Execution mode: test_double
+resume_01.pdf: OK
+resume_02.txt: OK
+resume_03.pdf: OK
+resume_04.txt: OK
+resume_05.pdf: OK
+resume_06.txt: OK
+resume_07.pdf: OK
+resume_08.txt: OK
+ok
+test_batch_keeps_raw_and_continues_on_error (test_extraction.TestExtraction.test_batch_keeps_raw_and_continues_on_error) ... Completed: 8 | Valid: 8 | Invalid: 0
+Outputs: /tmp/tmpnkyyj9_r/fixture-result
+Execution mode: test_double
+resume_01.pdf: OK
+resume_02.txt: ERROR - Expecting value: line 1 column 1 (char 0)
+resume_03.pdf: OK
+resume_04.txt: OK
+resume_05.pdf: OK
+resume_06.txt: OK
+resume_07.pdf: OK
+resume_08.txt: OK
+ok
+test_decimal_experience (test_extraction.TestExtraction.test_decimal_experience) ... ok
+test_duplicate_skill_rejected (test_extraction.TestExtraction.test_duplicate_skill_rejected) ... ok
+test_extra_key_rejected (test_extraction.TestExtraction.test_extra_key_rejected) ... ok
+test_hallucinated_quote_rejected (test_extraction.TestExtraction.test_hallucinated_quote_rejected) ... ok
+test_irrelevant_quote_rejected (test_extraction.TestExtraction.test_irrelevant_quote_rejected) ... ok
+test_json_mode_temperature (test_extraction.TestExtraction.test_json_mode_temperature) ... ok
+test_missing_key_rejected (test_extraction.TestExtraction.test_missing_key_rejected) ... ok
+test_missing_name_allowed (test_extraction.TestExtraction.test_missing_name_allowed) ... ok
+test_missing_skill_evidence_rejected (test_extraction.TestExtraction.test_missing_skill_evidence_rejected) ... ok
+test_negative_experience_rejected (test_extraction.TestExtraction.test_negative_experience_rejected) ... ok
+test_prompt_sections (test_extraction.TestExtraction.test_prompt_sections) ... ok
+test_schema_is_valid (test_extraction.TestExtraction.test_schema_is_valid) ... ok
+test_unknown_experience_null (test_extraction.TestExtraction.test_unknown_experience_null) ... ok
+test_wrong_type_rejected (test_extraction.TestExtraction.test_wrong_type_rejected) ... ok
+test_zero_experience_not_null (test_extraction.TestExtraction.test_zero_experience_not_null) ... ok
+test_all_eight_valid (test_resume_input.TestResumeInput.test_all_eight_valid) ... ok
+test_bad_extension (test_resume_input.TestResumeInput.test_bad_extension) ... ok
+test_bom (test_resume_input.TestResumeInput.test_bom) ... ok
+test_cleaning (test_resume_input.TestResumeInput.test_cleaning) ... ok
+test_corrupt_pdf (test_resume_input.TestResumeInput.test_corrupt_pdf) ... ok
+test_empty_pdf (test_resume_input.TestResumeInput.test_empty_pdf) ... ok
+test_empty_text (test_resume_input.TestResumeInput.test_empty_text) ... ok
+test_missing (test_resume_input.TestResumeInput.test_missing) ... ok
+test_multipage (test_resume_input.TestResumeInput.test_multipage) ... ok
+test_pdf_text (test_resume_input.TestResumeInput.test_pdf_text) ... ok
+test_scanned (test_resume_input.TestResumeInput.test_scanned) ... ok
+test_text (test_resume_input.TestResumeInput.test_text) ... ok
+test_token_count (test_resume_input.TestResumeInput.test_token_count) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.353s
+
+OK
+Completed: 8 | Valid: 7 | Invalid: 1
+Outputs: /tmp/tmp4lg_ek_c/fixture-result
