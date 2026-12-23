@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ResumeAnalysisV11",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "candidate_name",
+    "skills",
+    "years_of_experience",
+    "education",
+    "strengths",
+    "gaps",
+    "skill_evidence"
+  ],
+  "properties": {
+    "candidate_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 8
+    },
+    "years_of_experience": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 3
+    },
+    "strengths": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4
+    },
+    "gaps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4
+    },
+    "skill_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "skill",
+          "evidence"
+        ],
+        "properties": {
+          "skill": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      },
+      "maxItems": 8
+    }
+  }
+}

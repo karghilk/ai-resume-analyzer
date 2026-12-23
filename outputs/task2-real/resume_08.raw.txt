@@ -1,0 +1,1 @@
+{"candidate_name": "Hari Demo", "skills": ["Windows", "Networking", "PowerShell"], "years_of_experience": null, "education": [], "strengths": ["Documented troubleshooting steps", "practiced ticket triage"], "gaps": [], "skill_evidence": [{"skill": "Windows", "evidence": "Windows"}]}

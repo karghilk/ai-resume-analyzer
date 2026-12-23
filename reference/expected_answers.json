@@ -1,0 +1,297 @@
+{
+  "kind": "human-authored reference (not a model run)",
+  "records": {
+    "resume_01.pdf": {
+      "candidate_name": "Ananya Demo",
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI"
+      ],
+      "years_of_experience": 2,
+      "education": [
+        "BSc Statistics, Example University, 2022"
+      ],
+      "strengths": [
+        "Built sales dashboards",
+        "automated monthly reports"
+      ],
+      "gaps": [
+        "Cloud deployment"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "Python",
+          "evidence": "Skills: Python, SQL, Excel, Power BI."
+        },
+        {
+          "skill": "SQL",
+          "evidence": "Skills: Python, SQL, Excel, Power BI."
+        },
+        {
+          "skill": "Excel",
+          "evidence": "Skills: Python, SQL, Excel, Power BI."
+        },
+        {
+          "skill": "Power BI",
+          "evidence": "Skills: Python, SQL, Excel, Power BI."
+        }
+      ]
+    },
+    "resume_02.txt": {
+      "candidate_name": "Bala Demo",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "years_of_experience": 4,
+      "education": [
+        "BE Computer Science, Example Institute, 2019"
+      ],
+      "strengths": [
+        "Designed REST APIs",
+        "wrote automated tests"
+      ],
+      "gaps": [
+        "Kubernetes"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "Python",
+          "evidence": "Skills: Python, FastAPI, PostgreSQL, Docker."
+        },
+        {
+          "skill": "FastAPI",
+          "evidence": "Skills: Python, FastAPI, PostgreSQL, Docker."
+        },
+        {
+          "skill": "PostgreSQL",
+          "evidence": "Skills: Python, FastAPI, PostgreSQL, Docker."
+        },
+        {
+          "skill": "Docker",
+          "evidence": "Skills: Python, FastAPI, PostgreSQL, Docker."
+        }
+      ]
+    },
+    "resume_03.pdf": {
+      "candidate_name": "Charu Demo",
+      "skills": [
+        "Python",
+        "scikit-learn",
+        "pandas"
+      ],
+      "years_of_experience": null,
+      "education": [
+        "BTech Information Technology, Sample College, 2025"
+      ],
+      "strengths": [
+        "Built a classification project",
+        "documented evaluation metrics"
+      ],
+      "gaps": [
+        "Production model monitoring"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "Python",
+          "evidence": "Skills: Python, scikit-learn, pandas."
+        },
+        {
+          "skill": "scikit-learn",
+          "evidence": "Skills: Python, scikit-learn, pandas."
+        },
+        {
+          "skill": "pandas",
+          "evidence": "Skills: Python, scikit-learn, pandas."
+        }
+      ]
+    },
+    "resume_04.txt": {
+      "candidate_name": "Dinesh Demo",
+      "skills": [
+        "SQL",
+        "Python",
+        "pytest",
+        "Oracle"
+      ],
+      "years_of_experience": 3,
+      "education": [
+        "BCA, Example University, 2020"
+      ],
+      "strengths": [
+        "Verified source-to-target data",
+        "investigated reconciliation failures"
+      ],
+      "gaps": [
+        "Streaming pipelines"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "SQL",
+          "evidence": "Skills: SQL, Python, pytest, Oracle."
+        },
+        {
+          "skill": "Python",
+          "evidence": "Skills: SQL, Python, pytest, Oracle."
+        },
+        {
+          "skill": "pytest",
+          "evidence": "Skills: SQL, Python, pytest, Oracle."
+        },
+        {
+          "skill": "Oracle",
+          "evidence": "Skills: SQL, Python, pytest, Oracle."
+        }
+      ]
+    },
+    "resume_05.pdf": {
+      "candidate_name": "Esha Demo",
+      "skills": [
+        "JavaScript",
+        "React",
+        "CSS",
+        "HTML"
+      ],
+      "years_of_experience": 1.5,
+      "education": [
+        "BSc Computer Science, Sample College, 2023"
+      ],
+      "strengths": [
+        "Built responsive forms",
+        "improved keyboard navigation"
+      ],
+      "gaps": [
+        "Automated accessibility testing"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "JavaScript",
+          "evidence": "Skills: JavaScript, React, CSS, HTML."
+        },
+        {
+          "skill": "React",
+          "evidence": "Skills: JavaScript, React, CSS, HTML."
+        },
+        {
+          "skill": "CSS",
+          "evidence": "Skills: JavaScript, React, CSS, HTML."
+        },
+        {
+          "skill": "HTML",
+          "evidence": "Skills: JavaScript, React, CSS, HTML."
+        }
+      ]
+    },
+    "resume_06.txt": {
+      "candidate_name": "Farhan Demo",
+      "skills": [
+        "Linux",
+        "Bash",
+        "AWS",
+        "Git"
+      ],
+      "years_of_experience": 2.5,
+      "education": [
+        "Diploma Information Technology, Example Polytechnic, 2021"
+      ],
+      "strengths": [
+        "Investigated service alerts",
+        "maintained runbooks"
+      ],
+      "gaps": [
+        "Infrastructure as code"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "Linux",
+          "evidence": "Skills: Linux, Bash, AWS, Git."
+        },
+        {
+          "skill": "Bash",
+          "evidence": "Skills: Linux, Bash, AWS, Git."
+        },
+        {
+          "skill": "AWS",
+          "evidence": "Skills: Linux, Bash, AWS, Git."
+        },
+        {
+          "skill": "Git",
+          "evidence": "Skills: Linux, Bash, AWS, Git."
+        }
+      ]
+    },
+    "resume_07.pdf": {
+      "candidate_name": "Gita Demo",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Excel",
+        "data modelling"
+      ],
+      "years_of_experience": 5,
+      "education": [
+        "MBA Business Analytics, Example University, 2020"
+      ],
+      "strengths": [
+        "Documented business metrics",
+        "created stakeholder dashboards"
+      ],
+      "gaps": [
+        "Python"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "SQL",
+          "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+        },
+        {
+          "skill": "Tableau",
+          "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+        },
+        {
+          "skill": "Excel",
+          "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+        },
+        {
+          "skill": "data modelling",
+          "evidence": "Skills: SQL, Tableau, Excel, data modelling."
+        }
+      ]
+    },
+    "resume_08.txt": {
+      "candidate_name": "Hari Demo",
+      "skills": [
+        "Windows",
+        "Networking",
+        "PowerShell"
+      ],
+      "years_of_experience": 0,
+      "education": [],
+      "strengths": [
+        "Documented troubleshooting steps",
+        "practiced ticket triage"
+      ],
+      "gaps": [
+        "Enterprise system administration"
+      ],
+      "skill_evidence": [
+        {
+          "skill": "Windows",
+          "evidence": "Skills: Windows, Networking, PowerShell."
+        },
+        {
+          "skill": "Networking",
+          "evidence": "Skills: Windows, Networking, PowerShell."
+        },
+        {
+          "skill": "PowerShell",
+          "evidence": "Skills: Windows, Networking, PowerShell."
+        }
+      ]
+    }
+  }
+}

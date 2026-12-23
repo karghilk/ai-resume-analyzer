@@ -1,0 +1,14 @@
+{
+  "label": "improved",
+  "attempts": 16,
+  "valid": 16,
+  "tp": 52,
+  "fp": 6,
+  "fn": 8,
+  "precision": 0.896551724137931,
+  "recall": 0.8666666666666667,
+  "f1": 0.8813559322033899,
+  "exact_skill_set_accuracy": 0.75,
+  "valid_score_pairs": 8,
+  "average_absolute_score_difference": 3.125
+}

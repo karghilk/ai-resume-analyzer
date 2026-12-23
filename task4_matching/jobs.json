@@ -1,0 +1,14 @@
+[
+  {
+    "job_id": "python_developer",
+    "title": "Python Developer",
+    "description": "Build and maintain backend services with Python and FastAPI, query databases using SQL, package services with Docker, and collaborate through Git.",
+    "required_skills": ["Python", "FastAPI", "SQL", "Docker", "Git"]
+  },
+  {
+    "job_id": "data_analyst",
+    "title": "Data Analyst",
+    "description": "Analyze data with SQL and Python, prepare data using pandas, maintain Excel reports, and create dashboards in Power BI.",
+    "required_skills": ["SQL", "Python", "pandas", "Excel", "Power BI"]
+  }
+]

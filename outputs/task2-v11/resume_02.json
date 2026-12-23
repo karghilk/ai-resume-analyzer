@@ -1,0 +1,59 @@
+{
+  "file": "resume_02.txt",
+  "status": "ERROR",
+  "result": {
+    "candidate_name": "Bala Demo",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "years_of_experience": 4,
+    "education": [
+      "BE Computer Science, Example Institute, 2019"
+    ],
+    "strengths": [
+      "Designed REST APIs; wrote automated tests"
+    ],
+    "gaps": [
+      "Kubernetes"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Python",
+        "evidence": "Skills: Python."
+      },
+      {
+        "skill": "FastAPI",
+        "evidence": "Skills: FastAPI."
+      },
+      {
+        "skill": "PostgreSQL",
+        "evidence": "Skills: PostgreSQL."
+      },
+      {
+        "skill": "Docker",
+        "evidence": "Skills: Docker."
+      },
+      {
+        "skill": "Kubernetes",
+        "evidence": "Skills: Kubernetes."
+      },
+      {
+        "skill": "Onboarding guide",
+        "evidence": "Skills: Onboarding guide."
+      },
+      {
+        "skill": "Health checks",
+        "evidence": "Skills: Health checks."
+      },
+      {
+        "skill": "New developers",
+        "evidence": "Skills: New developers."
+      }
+    ]
+  },
+  "error": "exactly one evidence item is required for each listed skill",
+  "finish_reason": "stop"
+}

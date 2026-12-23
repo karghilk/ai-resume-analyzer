@@ -1,0 +1,9 @@
+              Candidate: Maya Demo
+
+Skills : Python, SQL,   Git
+  Experience: 5 years of professional experience.
+  Education : BSc Computing, Fictional College, 2021.
+
+Strengths: Wrote automated tests; maintained SQL reports.
+Development area: Docker.
+  Project: Used Python and Git to maintain a synthetic data tool.

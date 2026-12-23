@@ -1,0 +1,18 @@
+test_all_eight_valid (test_resume_input.TestResumeInput.test_all_eight_valid) ... ok
+test_bad_extension (test_resume_input.TestResumeInput.test_bad_extension) ... ok
+test_bom (test_resume_input.TestResumeInput.test_bom) ... ok
+test_cleaning (test_resume_input.TestResumeInput.test_cleaning) ... ok
+test_corrupt_pdf (test_resume_input.TestResumeInput.test_corrupt_pdf) ... ok
+test_empty_pdf (test_resume_input.TestResumeInput.test_empty_pdf) ... ok
+test_empty_text (test_resume_input.TestResumeInput.test_empty_text) ... ok
+test_missing (test_resume_input.TestResumeInput.test_missing) ... ok
+test_multipage (test_resume_input.TestResumeInput.test_multipage) ... ok
+test_pdf_text (test_resume_input.TestResumeInput.test_pdf_text) ... ok
+test_scanned (test_resume_input.TestResumeInput.test_scanned) ... ok
+test_text (test_resume_input.TestResumeInput.test_text) ... ok
+test_token_count (test_resume_input.TestResumeInput.test_token_count) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.169s
+
+OK

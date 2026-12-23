@@ -1,0 +1,22 @@
+resume,field,group,error,reviewer_note,reference,actual
+resume_01.pdf,candidate_name,core,1,Invalid JSON; candidate name unavailable in parsed output,"""Ananya Demo""","""<MISSING FIELD>"""
+resume_01.pdf,skills,core,1,Invalid JSON; skills unavailable,"[""Python"", ""SQL"", ""Excel"", ""Power BI""]","""<MISSING FIELD>"""
+resume_01.pdf,years_of_experience,core,1,Invalid JSON; experience unavailable,2,"""<MISSING FIELD>"""
+resume_01.pdf,education,core,1,Malformed and repetitive education output,"[""BSc Statistics, Example University, 2022""]","""<MISSING FIELD>"""
+resume_01.pdf,strengths,core,1,Strengths missing from incomplete response,"[""Built sales dashboards"", ""automated monthly reports""]","""<MISSING FIELD>"""
+resume_01.pdf,gaps,core,1,Gaps missing from incomplete response,"[""Cloud deployment""]","""<MISSING FIELD>"""
+resume_01.pdf,skill_evidence,bonus,1,Skill evidence missing,"[{""skill"": ""Python"", ""evidence"": ""Skills: Python, SQL, Excel, Power BI.""}, {""skill"": ""SQL"", ""evidence"": ""Skills: Python, SQL, Excel, Power BI.""}, {""skill"": ""Excel"", ""evidence"": ""Skills: Python, SQL, Excel, Power BI.""}, {""skill"": ""Power BI"", ""evidence"": ""Skills: Python, SQL, Excel, Power BI.""}]","""<MISSING FIELD>"""
+resume_02.txt,candidate_name,core,0,Correct candidate name,"""Bala Demo""","""Bala Demo"""
+resume_02.txt,skills,core,0,All four skills correct,"[""Python"", ""FastAPI"", ""PostgreSQL"", ""Docker""]","[""Python"", ""FastAPI"", ""PostgreSQL"", ""Docker""]"
+resume_02.txt,years_of_experience,core,0,Correct experience: 4 years,4,4
+resume_02.txt,education,core,1,Missing graduation year and unrelated characters,"[""BE Computer Science, Example Institute, 2019""]","[""BE Computer Science"", ""Example Institute"", ""], "", "" "", "" ""]"
+resume_02.txt,strengths,core,0,Both strengths correct,"[""Designed REST APIs"", ""wrote automated tests""]","[""Designed REST APIs"", ""Wrote automated tests""]"
+resume_02.txt,gaps,core,1,Missing Kubernetes development area,"[""Kubernetes""]",[]
+resume_02.txt,skill_evidence,bonus,1,Missing and mismatched skill evidence,"[{""skill"": ""Python"", ""evidence"": ""Skills: Python, FastAPI, PostgreSQL, Docker.""}, {""skill"": ""FastAPI"", ""evidence"": ""Skills: Python, FastAPI, PostgreSQL, Docker.""}, {""skill"": ""PostgreSQL"", ""evidence"": ""Skills: Python, FastAPI, PostgreSQL, Docker.""}, {""skill"": ""Docker"", ""evidence"": ""Skills: Python, FastAPI, PostgreSQL, Docker.""}]","[{""skill"": ""Designed REST APIs"", ""evidence"": ""At Imaginary API Works, implemented FastAPI endpoints""}]"
+resume_03.pdf,candidate_name,core,0,Correct candidate name,"""Charu Demo""","""Charu Demo"""
+resume_03.pdf,skills,core,0,All three skills correct,"[""Python"", ""scikit-learn"", ""pandas""]","[""Python"", ""scikit-learn"", ""pandas""]"
+resume_03.pdf,years_of_experience,core,0,Correct null experience,null,null
+resume_03.pdf,education,core,1,Missing graduation year and malformed entry,"[""BTech Information Technology, Sample College, 2025""]","[""BTech Information Technology"", ""Sample College"", ""], ""]"
+resume_03.pdf,strengths,core,0,Both strengths correct,"[""Built a classification project"", ""documented evaluation metrics""]","[""Built a classification project"", ""documented evaluation metrics""]"
+resume_03.pdf,gaps,core,1,Missing production model monitoring development area,"[""Production model monitoring""]",[]
+resume_03.pdf,skill_evidence,bonus,1,Incomplete and incorrect evidence,"[{""skill"": ""Python"", ""evidence"": ""Skills: Python, scikit-learn, pandas.""}, {""skill"": ""scikit-learn"", ""evidence"": ""Skills: Python, scikit-learn, pandas.""}, {""skill"": ""pandas"", ""evidence"": ""Skills: Python, scikit-learn, pandas.""}]","[{""skill"": ""Python"", ""evidence"": ""Trained a scikit-learn classifier on a synthetic dataset using pandas for preparation.""}, {""skill"": ""scikit-learn"", ""evidence"": ""Compared precision and recall and included a reproducible notebook.""}]"

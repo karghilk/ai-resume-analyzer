@@ -1,0 +1,20 @@
+RESUME
+
+Candidate: Dinesh Demo
+
+Role: ETL Test Engineer
+
+Experience: 3 years of experience.
+
+Skills: SQL, Python, pytest, Oracle.
+
+Education: BCA, Example University, 2020.
+
+Strengths: Verified source-to-target data; investigated reconciliation failures.
+
+Development area: Streaming pipelines.
+
+Work: At Placeholder Data Services, created Oracle validation queries and maintained pytest checks.
+
+Project: Used Python to compare synthetic sales records across staging and target tables.
+Page 1 of 1

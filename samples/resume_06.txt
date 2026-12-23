@@ -1,0 +1,20 @@
+RESUME
+
+Candidate: Farhan Demo
+
+Role: Cloud Support Associate
+
+Experience: 2.5 years of experience.
+
+Skills: Linux, Bash, AWS, Git.
+
+Education: Diploma Information Technology, Example Polytechnic, 2021.
+
+Strengths: Investigated service alerts; maintained runbooks.
+
+Development area: Infrastructure as code.
+
+Work: At Imaginary Cloud Desk, checked Linux logs, used Bash scripts to collect diagnostics and tracked changes in Git.
+
+Project: Configured an AWS learning environment using dummy workloads.
+Page 1 of 1

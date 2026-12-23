@@ -1,0 +1,39 @@
+{
+  "file": "resume_08.txt",
+  "status": "OK",
+  "result": {
+    "candidate_name": "Hari Demo",
+    "skills": [
+      "Windows",
+      "Networking",
+      "PowerShell"
+    ],
+    "years_of_experience": 0,
+    "education": [
+      "BSc Computing, Example College, 2022"
+    ],
+    "strengths": [
+      "Documented troubleshooting steps",
+      "practiced ticket triage"
+    ],
+    "gaps": [
+      "Enterprise system administration"
+    ],
+    "skill_evidence": [
+      {
+        "skill": "Windows",
+        "evidence": "Skills: Windows, Networking, PowerShell."
+      },
+      {
+        "skill": "Networking",
+        "evidence": "Skills: Windows, Networking, PowerShell."
+      },
+      {
+        "skill": "PowerShell",
+        "evidence": "Skills: Windows, Networking, PowerShell."
+      }
+    ]
+  },
+  "error": null,
+  "finish_reason": "stop"
+}

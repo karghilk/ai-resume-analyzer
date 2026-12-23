@@ -1,0 +1,84 @@
+test_all_match (test_matching.MatchingTests.test_all_match) ... ok
+test_batch_32_calls (test_matching.MatchingTests.test_batch_32_calls) ... python_developer | resume_01 | Run 1: OK | LLM score: 40 | keyword: 40
+python_developer | resume_01 | Run 2: OK | LLM score: 40 | keyword: 40
+python_developer | resume_02 | Run 1: OK | LLM score: 60 | keyword: 60
+python_developer | resume_02 | Run 2: OK | LLM score: 60 | keyword: 60
+python_developer | resume_03 | Run 1: OK | LLM score: 20 | keyword: 20
+python_developer | resume_03 | Run 2: OK | LLM score: 20 | keyword: 20
+python_developer | resume_04 | Run 1: OK | LLM score: 40 | keyword: 40
+python_developer | resume_04 | Run 2: OK | LLM score: 40 | keyword: 40
+python_developer | resume_05 | Run 1: OK | LLM score: 0 | keyword: 0
+python_developer | resume_05 | Run 2: OK | LLM score: 0 | keyword: 0
+python_developer | resume_06 | Run 1: OK | LLM score: 20 | keyword: 20
+python_developer | resume_06 | Run 2: OK | LLM score: 20 | keyword: 20
+python_developer | resume_07 | Run 1: OK | LLM score: 20 | keyword: 20
+python_developer | resume_07 | Run 2: OK | LLM score: 20 | keyword: 20
+python_developer | resume_08 | Run 1: OK | LLM score: 0 | keyword: 0
+python_developer | resume_08 | Run 2: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_01 | Run 1: OK | LLM score: 80 | keyword: 80
+data_analyst | resume_01 | Run 2: OK | LLM score: 80 | keyword: 80
+data_analyst | resume_02 | Run 1: OK | LLM score: 20 | keyword: 20
+data_analyst | resume_02 | Run 2: OK | LLM score: 20 | keyword: 20
+data_analyst | resume_03 | Run 1: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_03 | Run 2: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_04 | Run 1: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_04 | Run 2: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_05 | Run 1: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_05 | Run 2: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_06 | Run 1: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_06 | Run 2: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_07 | Run 1: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_07 | Run 2: OK | LLM score: 40 | keyword: 40
+data_analyst | resume_08 | Run 1: OK | LLM score: 0 | keyword: 0
+data_analyst | resume_08 | Run 2: OK | LLM score: 0 | keyword: 0
+ok
+test_batch_invalid_scores_unranked_keyword_still_present (test_matching.MatchingTests.test_batch_invalid_scores_unranked_keyword_still_present) ... Calls: 32 | Valid JSON: 32 | Score consistent: 16/16 valid pairs
+Ranking table: /tmp/tmp04c30qpm/results/ranking_table.csv
+python_developer | resume_01 | Run 1: ERROR | LLM score: None | keyword: 40
+python_developer | resume_01 | Run 2: ERROR | LLM score: None | keyword: 40
+python_developer | resume_02 | Run 1: ERROR | LLM score: None | keyword: 60
+python_developer | resume_02 | Run 2: ERROR | LLM score: None | keyword: 60
+python_developer | resume_03 | Run 1: ERROR | LLM score: None | keyword: 20
+python_developer | resume_03 | Run 2: ERROR | LLM score: None | keyword: 20
+python_developer | resume_04 | Run 1: ERROR | LLM score: None | keyword: 40
+python_developer | resume_04 | Run 2: ERROR | LLM score: None | keyword: 40
+python_developer | resume_05 | Run 1: ERROR | LLM score: None | keyword: 0
+python_developer | resume_05 | Run 2: ERROR | LLM score: None | keyword: 0
+python_developer | resume_06 | Run 1: ERROR | LLM score: None | keyword: 20
+python_developer | resume_06 | Run 2: ERROR | LLM score: None | keyword: 20
+python_developer | resume_07 | Run 1: ERROR | LLM score: None | keyword: 20
+python_developer | resume_07 | Run 2: ERROR | LLM score: None | keyword: 20
+python_developer | resume_08 | Run 1: ERROR | LLM score: None | keyword: 0
+python_developer | resume_08 | Run 2: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_01 | Run 1: ERROR | LLM score: None | keyword: 80
+data_analyst | resume_01 | Run 2: ERROR | LLM score: None | keyword: 80
+data_analyst | resume_02 | Run 1: ERROR | LLM score: None | keyword: 20
+data_analyst | resume_02 | Run 2: ERROR | LLM score: None | keyword: 20
+data_analyst | resume_03 | Run 1: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_03 | Run 2: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_04 | Run 1: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_04 | Run 2: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_05 | Run 1: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_05 | Run 2: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_06 | Run 1: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_06 | Run 2: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_07 | Run 1: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_07 | Run 2: ERROR | LLM score: None | keyword: 40
+data_analyst | resume_08 | Run 1: ERROR | LLM score: None | keyword: 0
+data_analyst | resume_08 | Run 2: ERROR | LLM score: None | keyword: 0
+ok
+test_competition_rank (test_matching.MatchingTests.test_competition_rank) ... ok
+test_exact_match_case_insensitive (test_matching.MatchingTests.test_exact_match_case_insensitive) ... ok
+test_inconsistent_evidence_flagged (test_matching.MatchingTests.test_inconsistent_evidence_flagged) ... ok
+test_invalid_response_not_rankable (test_matching.MatchingTests.test_invalid_response_not_rankable) ... ok
+test_jobs_and_candidates (test_matching.MatchingTests.test_jobs_and_candidates) ... ok
+test_reject_reference_in_live_runner (test_matching.MatchingTests.test_reject_reference_in_live_runner) ... ok
+test_score_request_no_identity (test_matching.MatchingTests.test_score_request_no_identity) ... ok
+test_zero_match (test_matching.MatchingTests.test_zero_match) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.010s
+
+OK
+Calls: 32 | Valid JSON: 0 | Score consistent: 0/0 valid pairs
+Ranking table: /tmp/tmpvfjxzind/results/ranking_table.csv
