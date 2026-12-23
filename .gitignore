@@ -4,3 +4,11 @@ __pycache__/
 *.gguf
 outputs/
 .env
+
+# Day 5 evaluation artifacts
+.coverage
+.coverage.*
+.pytest_cache/
+__pycache__/
+task5_evaluation/coverage_baseline/
+task5_evaluation/coverage_improved/

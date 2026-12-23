@@ -1,0 +1,14 @@
+{
+  "label": "baseline",
+  "attempts": 16,
+  "valid": 16,
+  "tp": 46,
+  "fp": 6,
+  "fn": 14,
+  "precision": 0.8846153846153846,
+  "recall": 0.7666666666666667,
+  "f1": 0.8214285714285715,
+  "exact_skill_set_accuracy": 0.5,
+  "valid_score_pairs": 8,
+  "average_absolute_score_difference": 5
+}
