@@ -1,94 +1,274 @@
-# Week 4 – Day 4 | Task 2: Extraction Prompt and Schema
+﻿# AI Resume Analyzer
 
-This package is independent and contains all Task 1 inputs/code as well as Task 2 source. All eight resumes are fictional; there are no actual applicants or identifying details.
+An LLM-powered resume analysis API that extracts candidate
+skills, compares them with job requirements, and generates
+structured skill-matching results.
 
-## Task 2 files
+Developed as part of Week 4 LLM Fundamentals training.
 
-- `schema/resume_schema_v1.json` — JSON Schema with the six required fields plus skill evidence.
-- `prompts/resume_extraction_v1.0.0.txt` — versioned system prompt with Role, Task, Output Format and Constraints.
-- `extraction.py` — llama-cpp JSON Schema mode, temperature 0, schema validation and exact supporting-quote validation.
-- `run_task2.py` — eight-resume batch runner; preserves raw results and errors.
-- `manual_review.py` — interactive manual review of three resumes.
-- `reference/expected_answers.json` — human-authored reference answers for the fictional inputs (not predictions).
-- `reference/manual_review_rubric.md` — field-level error-count method.
-- `reports/manual_review_template.csv` — blank review sheet, not actual scores.
-- `reports/task2_test_results.txt` — executed unit tests, including test-double pipeline tests.
-- `reports/task2_execution_status.txt` — what was performed, and what still requires the local model.
-- `repository.bundle` — complete Git history on feature/resume-analyzer including the Task 1 and Task 2 commits.
+## Features
 
-## Run on Windows with your previous Qwen setup
+- PDF, TXT and direct text input
+- Structured JSON extraction
+- Local Qwen inference
+- Optional hosted LLM configuration
+- Deterministic skill-matching score
+- Matched and missing skills
+- Token usage and estimated API cost
+- Input validation and request IDs
+- Retry and timeout handling
+- Batch analysis of up to five resumes
+- Automated tests and golden-set evaluation
 
-Open PowerShell in the extracted folder. The following uses Python 3.12, matching the earlier Qwen lab. First check whether the existing global Python environment can load llama-cpp:
+## Architecture
 
-```powershell
-py -3.12 -c "import llama_cpp; print(llama_cpp.__version__)"
-py -3.12 -m pip install -r requirements-task2.txt
+```mermaid
+flowchart TD
+    A[Resume and Job Description] --> B[FastAPI]
+    B --> C[Input Validation]
+    C --> D[Text Extraction]
+    D --> E[LLM Extraction]
+    E --> F[JSON Validation]
+    F --> G[Skill Matching]
+    G --> H[Structured API Response]
+    F -->|Invalid response| I[Retry]
+    I --> E
 ```
 
-If the import fails, use the Python executable from the previous environment where llama-cpp-python was installed, or create a separate venv and install the CPU library. The exact Windows wheel availability varies by Python version.
+## Technology Stack
+
+| Component | Technology |
+|---|---|
+| Language | Python 3.12 |
+| API | FastAPI |
+| Server | Uvicorn |
+| Local model | Qwen2.5-0.5B-Instruct |
+| Inference | llama-cpp-python |
+| Validation | Pydantic |
+| PDF extraction | PyMuPDF |
+| Token counting | tiktoken |
+| Testing | Pytest, TestClient |
+| Coverage | pytest-cov |
+| Version control | Git and GitHub |
+
+## Installation
+
+Clone the repository:
+
+```powershell
+git clone https://github.com/karghilk/ai-resume-analyzer.git
+cd ai-resume-analyzer
+```
+
+Create a Python environment:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-task2.txt
-.\.venv\Scripts\python.exe -m pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+$python = ".\.venv\Scripts\python.exe"
+
+& $python -m pip install -r requirements.txt
+& $python -m pip install -r requirements-task2.txt
+& $python -m pip install -r requirements-api.txt
+& $python -m pip install pytest-cov
 ```
 
-If using the venv, replace `py -3.12` in the following commands with `.\.venv\Scripts\python.exe`.
-
-### Locate the previously downloaded Qwen model
+Install llama-cpp-python using a compatible CPU wheel
+if it is not already installed:
 
 ```powershell
-Get-ChildItem -Path 'D:\pykar\LLM' -Filter '*.gguf' -File -Recurse | Select-Object FullName
+& $python -m pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 ```
 
-Copy the exact Qwen2.5-0.5B-Instruct GGUF path shown. Assign it with quotes, then use the batch runner:
+A compatible Qwen2.5-0.5B-Instruct GGUF model is required
+for local inference. The model is not bundled.
+
+## Environment Configuration
 
 ```powershell
-$model = 'PASTE_THE_FULL_GGUF_PATH_HERE'
-py -3.12 run_task2.py --model "$model"
+Copy-Item .env.example .env
+notepad .env
 ```
 
-The runner uses JSON Schema mode with temperature zero, seed 42, CPU inference and a 4096 context. It records the model SHA-256, version, individual raw response, parsed JSON and any validation error. An invalid response remains visible and is not replaced with an invented result. A small model can still get facts wrong even when the JSON matches the schema. For a repeated run, specify a fresh output folder with `--output outputs/task2-rerun`.
+Configure the actual model path:
 
-### Manually check three model outputs
+```env
+LLM_PROVIDER=local
+MODEL_PATH="C:/models/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+LLM_TIMEOUT=120
+```
+
+Hosted inference can optionally be configured with
+LLM_PROVIDER, LLM_API_KEY and LLM_MODEL.
+
+Never commit the actual .env file or API credentials.
+
+## Run the API
 
 ```powershell
-py -3.12 manual_review.py
+& $python -m uvicorn task5_api.main:app --host 127.0.0.1 --port 8000
 ```
 
-The reviewer displays each original resume, authored reference and actual model output side by side in the terminal. Enter 0 for a correct field or 1 for a field-level error. Enter a reason for each error. Core fields have 18 possible error points across three resumes, with 3 additional evidence checks. Equivalent supported wording is acceptable. Do not count an unknown experience as 0 years.
+Open Swagger UI:
 
-### Test the code
+http://127.0.0.1:8000/docs
+
+## API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | /health | Service health |
+| GET | /docs | Interactive API documentation |
+| POST | /analyze | Analyze one resume |
+| POST | /analyze-batch | Analyze multiple resumes |
+
+## Example Requests
+
+Health check:
 
 ```powershell
-py -3.12 -m unittest discover -s tests -v
+curl.exe http://127.0.0.1:8000/health
 ```
 
-## Submission checklist (after real inference and review)
-
-- JSON schema and versioned system prompt.
-- `outputs/task2-real/manifest.json` and individual `resume_*.json` model outputs for all eight inputs.
-- `outputs/task2-real/manual_review.csv` and `manual_review_summary.json` for the three reviewed resumes.
-- Optional: unit test evidence and bonus skill-evidence quotes.
-
-No live model outputs or completed manual error scores are included in the initial ZIP because no GGUF model/runtime was available during packaging. Unit tests use a clearly labeled test double, not a real model. The reference answers are not a substitute for running and manually checking the model.
-
-## Git history
-
-Restore both task commits on the requested branch:
+Direct resume text:
 
 ```powershell
-git clone -b feature/resume-analyzer .\repository.bundle ..\AI-Resume-Analyzer-Task2-Git
-cd ..\AI-Resume-Analyzer-Task2-Git
-git branch --show-current
-git log --oneline
+curl.exe -X POST "http://127.0.0.1:8000/analyze" -F "resume_text=Arun Kumar. Skills: Python, SQL." -F "job_description=Required skills: Python, SQL, Docker"
 ```
 
-Run the same commands above from the cloned folder if you want to commit your results in the restored repo. After actual inference and review, optionally commit the real evidence (only dummy resumes):
+PDF upload:
 
 ```powershell
-git add -f outputs/task2-real
-git commit -m "Record eight JSON-mode resume extractions and three manual reviews"
+curl.exe -X POST "http://127.0.0.1:8000/analyze" -F "file=@samples/resume_01.pdf" -F "job_description=Required skills: Python, SQL, Excel"
 ```
 
-The source and versioned prompt are already committed in the bundle. If your employer requires a specific training repository, copy the source to its feature branch and commit there instead; the bundle does not modify an existing repository.
+## Example Response
+
+Illustrative response fields; actual extraction and scores
+depend on model output.
+
+```json
+{
+  "candidate_name": "Arun Kumar",
+  "score": 67,
+  "matched_skills": ["Python", "SQL"],
+  "missing_skills": ["Docker"],
+  "reasoning": "2 of 3 extracted required skills match.",
+  "estimated_cost_usd": 0.0
+}
+```
+
+Actual responses contain token usage and a request ID in the response header.
+
+## Scoring
+
+Score = round(100 * matched skills / extracted required skills)
+
+Matching uses case-insensitive skill names.
+
+The score represents extracted skill overlap only.
+It is not a measure of employability or candidate quality.
+
+## Error Handling
+
+| HTTP Status | Meaning |
+|---|---|
+| 413 | File or token limit exceeded |
+| 415 | Unsupported file type |
+| 422 | Invalid or empty input |
+| 502 | Invalid upstream response |
+| 503 | Temporary upstream failure |
+
+The application allows one retry after a failed attempt.
+
+## Evaluation Results
+
+Eight synthetic resumes were evaluated twice with each
+prompt, producing 32 real local inference attempts.
+
+| Metric | Baseline | Improved |
+|---|---:|---:|
+| Precision | 88.46% | 89.66% |
+| Recall | 76.67% | 86.67% |
+| F1 score | 82.14% | 88.14% |
+| Exact extraction accuracy | 50% | 75% |
+| Average score difference | 5.000 | 3.125 |
+| Valid structured responses | 16/16 | 16/16 |
+
+## Automated Testing
+
+```powershell
+& $python -m pytest tests_day5 -v --cov=task5_api --cov-report=term-missing
+```
+
+Verified results:
+
+- Seven tests passed
+- Zero failures
+- API statement coverage: 68%
+
+The evaluation script uses the currently installed prompt.
+The baseline and improved evidence is preserved under
+task5_evaluation/results. Reproduction requires the
+corresponding prompt version and a fresh output directory.
+
+## Project Structure
+
+- task5_api/ - FastAPI application
+- task5_evaluation/ - Evaluation scripts and results
+- tests_day5/ - Mocked API tests
+- task3_validation/ - Validation and retry experiments
+- task4_matching/ - Skill-matching implementation
+- samples/ - Synthetic resumes
+- reference/ - Human-authored expected answers
+- prompts/ - Versioned extraction prompts
+- schema/ - JSON schemas
+
+## Security
+
+- Credentials are loaded from environment variables.
+- Actual .env files must remain outside Git.
+- Maximum file size: 5 MB.
+- Resume token limit: 1500.
+- Job description token limit: 500.
+- Request IDs support troubleshooting.
+- API error responses avoid exposing credentials.
+
+## Limitations and Fairness
+
+The model can omit skills, copy job requirements into
+candidate skills, and produce inconsistent extractions.
+
+Substring validation may accept incorrect partial matches.
+Scanned PDFs requiring OCR are not supported.
+
+The evaluation uses a small synthetic dataset, which was
+also used to identify prompt weaknesses. Results do not
+establish performance on unseen real-world resumes.
+
+Hosted inference has not been tested. Upstream timeout
+and rate-limit failures were simulated. Local inference
+may continue after a request timeout.
+
+The score excludes demographic characteristics from its
+explicit matching formula, but model extraction may still
+introduce bias. Fairness across demographic groups has
+not been established.
+
+This project is an educational prototype, not an automated
+hiring or rejection system. Human review is required.
+
+## Training Documentation
+
+- [Day 4 Task 1](README-Task1.md)
+- [Day 4 Task 2](README_DAY4_TASK2.md)
+- [Day 4 Validation](task3_validation/README.md)
+- [Day 4 Matching](task4_matching/README.md)
+- [Day 5 API and Error Handling](README_DAY5.md)
+- [Day 5 Tests and Evaluation](README_DAY5_TASK3.md)
+
+## Author
+
+Karghil K
+
+Generative AI and Machine Learning Engineering
+
